@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Raseena V</title>
+    <meta name="description" content="About Raseena V, Assistant Professor in Computer Applications at SAFI Institute of Advanced Study.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .about-text h3 {
+            margin-top: 2rem;
+            color: var(--secondary-color);
+        }
+        .timeline {
+            margin-top: 2rem;
+            border-left: 2px solid var(--border-color);
+            padding-left: 1.5rem;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1.85rem;
+            top: 0.3rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--secondary-color);
+            border: 3px solid var(--white);
+        }
+        .timeline-date {
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Raseena <span>V</span>.</a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Me</a></li>
+                <li><a href="teaching.html">Teaching</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>About Me</h1>
+            <p>Academic Background & Professional Journey</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <section class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Raseena V Professional Portrait">
+            </div>
+            <div class="about-text">
+                <h2>Biography</h2>
+                <p>Hello! I am Raseena V, currently serving as an Assistant Professor in the Department of Computer Applications at SAFI Institute of Advanced Study (Autonomous), Vazhayur. I am deeply committed to imparting quality education to my students and fostering an environment of critical thinking and technological innovation.</p>
+                <br>
+                <p>My academic journey has always been driven by a passion for exploring the depths of computer science and its practical applications in solving real-world problems. I specialize in teaching various core and advanced topics in computer science.</p>
+                
+                <h3>Education</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Year - Year</div>
+                        <h4>Master of Computer Applications (MCA)</h4>
+                        <p>University Name, Location</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Year - Year</div>
+                        <h4>Bachelor of Computer Applications / BSc Computer Science</h4>
+                        <p>University Name, Location</p>
+                    </div>
+                </div>
+
+                <h3>Professional Experience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Present</div>
+                        <h4>Assistant Professor</h4>
+                        <p>SAFI Institute of Advanced Study (Autonomous), Vazhayur</p>
+                        <p>Teaching undergraduate and postgraduate courses, mentoring students, and contributing to departmental development.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Raseena V. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
